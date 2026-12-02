@@ -89,6 +89,10 @@
    "problem": "Could not read jobs: Gave up on https://gategroup.wd3.myworkdayjobs.com/wday/cxs/gategroup/GateGroup_External_Careers/jobs: HTTP 429 from https://gategroup.wd3.myworkdayjobs.com/wday/cxs/gategroup/GateGroup_External_Careers/jobs"
   },
   {
+   "employer": "Cirium",
+   "problem": "Could not read jobs: Gave up on https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/ciriumcareers/jobs: HTTP 429 from https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/ciriumcareers/jobs"
+  },
+  {
    "employer": "Flight Safety International",
    "problem": "Returned zero jobs. Its careers page may have changed."
   },
@@ -121,5 +125,5 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   }
  ],
- "run": "2026-12-01T08:12:31+00:00"
+ "run": "2026-12-02T14:53:32+00:00"
 }
