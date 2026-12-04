@@ -1,7 +1,7 @@
 # Exact versions, so an unexpected update can't change how the site behaves.
 # GitHub's Dependabot suggests updates when new versions or security fixes come out.
 requests==2.34.2
-PyYAML==6.0.3
+PyYAML==6.0.4
 Jinja2==3.1.6
 Markdown==3.11
 pycountry==26.2.16
