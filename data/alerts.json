@@ -65,6 +65,10 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   },
   {
+   "employer": "Moog",
+   "problem": "Could not read jobs: Gave up on https://moog.wd5.myworkdayjobs.com/wday/cxs/moog/MOOG_External_Career_Site/jobs: HTTP 429 from https://moog.wd5.myworkdayjobs.com/wday/cxs/moog/MOOG_External_Career_Site/jobs"
+  },
+  {
    "employer": "Arup",
    "problem": "Returned zero jobs. Its careers page may have changed."
   },
@@ -73,5 +77,5 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   }
  ],
- "run": "2026-12-09T03:09:41+00:00"
+ "run": "2026-12-09T19:38:41+00:00"
 }
