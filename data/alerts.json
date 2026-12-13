@@ -1,6 +1,10 @@
 {
  "alerts": [
   {
+   "employer": "United Airlines",
+   "problem": "Returned zero jobs. Its careers page may have changed."
+  },
+  {
    "employer": "Azul",
    "problem": "Returned zero jobs. Its careers page may have changed."
   },
@@ -53,10 +57,6 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   },
   {
-   "employer": "GE Aerospace",
-   "problem": "Could not read jobs: HTTP 520 from https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs"
-  },
-  {
    "employer": "JetZero",
    "problem": "Could not read jobs: HTTP 404 from https://boards-api.greenhouse.io/v1/boards/jetzero/jobs"
   },
@@ -77,5 +77,5 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   }
  ],
- "run": "2026-12-12T21:28:59+00:00"
+ "run": "2026-12-13T20:39:38+00:00"
 }
