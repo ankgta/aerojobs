@@ -33,16 +33,16 @@
    "problem": "Site's robots.txt does not allow reading it: robots.txt does not allow https://api.smartrecruiters.com/v1/companies/airnewzealand/postings?limit=100&offset=0"
   },
   {
-   "employer": "Heathrow Airport",
-   "problem": "Site's robots.txt does not allow reading it: robots.txt does not allow https://encd.fa.em3.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_3001,limit=25,offset=0,sortBy=POSTING_DATES_DESC"
-  },
-  {
    "employer": "AAR",
    "problem": "Returned zero jobs. Its careers page may have changed."
   },
   {
    "employer": "Joramco",
    "problem": "Returned zero jobs. Its careers page may have changed."
+  },
+  {
+   "employer": "Boeing",
+   "problem": "Could not read jobs: Gave up on https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs: HTTP 429 from https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs"
   },
   {
    "employer": "Heart Aerospace",
@@ -81,6 +81,10 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   },
   {
+   "employer": "Travelport",
+   "problem": "Site's robots.txt does not allow reading it: robots.txt does not allow https://ejzg.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,limit=25,offset=0,sortBy=POSTING_DATES_DESC"
+  },
+  {
    "employer": "Cirrus Aircraft",
    "problem": "Could not read jobs: api/jobs: robots.txt does not allow https://careers-cirrusaircraft.icims.com/api/jobs; html_search: robots.txt does not allow https://careers-cirrusaircraft.icims.com/jobs/search?ss=1&in_iframe=1; sitemap: robots.txt does not allow https://careers-cirrusaircraft.icims.com/sitemaps/index.xml"
   },
@@ -93,5 +97,5 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   }
  ],
- "run": "2026-12-18T21:51:07+00:00"
+ "run": "2026-12-19T11:25:04+00:00"
 }
