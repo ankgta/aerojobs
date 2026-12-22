@@ -65,6 +65,10 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   },
   {
+   "employer": "World Fuel Services",
+   "problem": "Could not read jobs: Gave up on https://wfscorp.wd5.myworkdayjobs.com/wday/cxs/wfscorp/wfscareers/jobs: HTTP 429 from https://wfscorp.wd5.myworkdayjobs.com/wday/cxs/wfscorp/wfscareers/jobs"
+  },
+  {
    "employer": "VistaJet",
    "problem": "Could not read jobs: api/jobs: robots.txt does not allow https://careers-vistaglobal.icims.com/api/jobs; html_search: robots.txt does not allow https://careers-vistaglobal.icims.com/jobs/search?ss=1&in_iframe=1; sitemap: robots.txt does not allow https://careers-vistaglobal.icims.com/sitemaps/index.xml"
   },
@@ -77,8 +81,20 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   },
   {
+   "employer": "Moog",
+   "problem": "Could not read jobs: Gave up on https://moog.wd5.myworkdayjobs.com/wday/cxs/moog/MOOG_External_Career_Site/jobs: HTTP 429 from https://moog.wd5.myworkdayjobs.com/wday/cxs/moog/MOOG_External_Career_Site/jobs"
+  },
+  {
+   "employer": "Crane Aerospace",
+   "problem": "Could not read jobs: Gave up on https://cranecompany.wd5.myworkdayjobs.com/wday/cxs/cranecompany/Careers/jobs: HTTP 429 from https://cranecompany.wd5.myworkdayjobs.com/wday/cxs/cranecompany/Careers/jobs"
+  },
+  {
    "employer": "Cirrus Aircraft",
    "problem": "Could not read jobs: api/jobs: robots.txt does not allow https://careers-cirrusaircraft.icims.com/api/jobs; html_search: robots.txt does not allow https://careers-cirrusaircraft.icims.com/jobs/search?ss=1&in_iframe=1; sitemap: robots.txt does not allow https://careers-cirrusaircraft.icims.com/sitemaps/index.xml"
+  },
+  {
+   "employer": "Woodward",
+   "problem": "Could not read jobs: Gave up on https://woodward.wd5.myworkdayjobs.com/wday/cxs/woodward/woodward/jobs: HTTP 429 from https://woodward.wd5.myworkdayjobs.com/wday/cxs/woodward/woodward/jobs"
   },
   {
    "employer": "Arup",
@@ -89,5 +105,5 @@
    "problem": "Returned zero jobs. Its careers page may have changed."
   }
  ],
- "run": "2026-12-21T13:38:01+00:00"
+ "run": "2026-12-22T00:14:33+00:00"
 }
