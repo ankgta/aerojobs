@@ -10,7 +10,7 @@ This policy explains what information {{ site.site_name }} ("we", "us") collects
 
 - You can search and read every job without an account and without giving us any personal details.
 - We use cookies for visitor statistics (Google Analytics) and advertising (Google AdSense).
-- Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent before these cookies are used.
+- A banner at the bottom of the page asks you to accept or decline these cookies. In the European Economic Area, the United Kingdom and Switzerland they stay off until you accept. You can change your choice at any time with "Cookie settings" in the footer.
 - When you click "Apply", you leave this site. The employer's own privacy policy then applies.
 
 ## Information we collect
@@ -32,11 +32,11 @@ You can block or delete cookies in your browser settings. The site works without
 
 ## Advertising
 
-We show ads served by Google. Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and other sites on the internet.
+We show, or may show, ads served by Google. Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and other sites on the internet.
 
 You can opt out of personalised advertising in [Google's Ad Settings](https://adssettings.google.com/), or opt out of some third-party vendors' use of cookies at [www.aboutads.info](https://www.aboutads.info/). Learn more in [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
-Visitors in the European Economic Area, the UK and Switzerland see a consent message, provided through Google's certified consent tool, and can accept or refuse these cookies and change their choice later.
+You can accept or decline analytics and advertising cookies using the banner shown on your first visit, and change your choice at any time using "Cookie settings" in the footer. In the European Economic Area, the UK and Switzerland these cookies are switched off until you accept. If you decline, Google may still receive basic, cookie-free signals needed to keep the site working, but will not set analytics or advertising cookies.
 
 ## Links to employers
 

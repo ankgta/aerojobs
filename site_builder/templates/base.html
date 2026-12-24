@@ -39,6 +39,13 @@ function gtag(){dataLayer.push(arguments);}
 gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
   analytics_storage: 'denied', region: {{ ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]|tojson }}});
 gtag('consent', 'default', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+// A visitor's saved choice (from the cookie banner) overrides the defaults above.
+try {
+  var savedConsent = localStorage.getItem('aj_consent');
+  if (savedConsent === 'granted' || savedConsent === 'denied') {
+    gtag('consent', 'update', {ad_storage: savedConsent, ad_user_data: savedConsent, ad_personalization: savedConsent, analytics_storage: savedConsent});
+  }
+} catch (e) {}
 </script>
 {% endif %}
 {% if site.google_analytics_id %}
@@ -105,6 +112,7 @@ gtag('consent', 'default', {ad_storage: 'granted', ad_user_data: 'granted', ad_p
           <li><a href="{{ link('contact') }}">Contact</a></li>
           <li><a href="{{ link('privacy') }}">Privacy policy</a></li>
           <li><a href="{{ link('terms') }}">Terms of use</a></li>
+          {% if site.google_analytics_id or site.adsense_client %}<li><button type="button" class="linklike" data-consent-open>Cookie settings</button></li>{% endif %}
         </ul>
       </div>
     </div>
@@ -112,6 +120,15 @@ gtag('consent', 'default', {ad_storage: 'granted', ad_user_data: 'granted', ad_p
     <p class="version-stamp">{{ version_info.version }} · {{ version_info.updated_at }}</p>
   </div>
 </footer>
+{% if site.google_analytics_id or site.adsense_client %}
+<div id="consent-bar" class="consent-bar" role="dialog" aria-label="Cookie choices" hidden>
+  <p>We use cookies for visitor statistics{% if site.adsense_client %} and to show ads{% endif %}. You can accept or decline, and change your mind any time under "Cookie settings" in the footer. <a href="{{ link('privacy') }}">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn-ghost" data-consent="denied">Decline</button>
+    <button type="button" class="btn" data-consent="granted">Accept</button>
+  </div>
+</div>
+{% endif %}
 <script src="{{ asset('static/site.js') }}" defer></script>
 {% block scripts %}{% endblock %}
 </body>

@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 21 November 2026 (Batch 5: Jet Aviation + GKN Aerospace + Arup + Textron enabled). Update this file whenever something changes.
+Last updated: 24 December 2026 (v1.1k: cookie consent banner + privacy page fix; earlier: Batch 5 employers). Update this file whenever something changes.
 
 ## In one line
 
@@ -114,6 +114,15 @@ Browser inspection of India batch found:
 
 There is no AI sorting of job titles into role groups, and there never has been. Titles are sorted
 only by free word-matching rules in `fetcher/roles.py`.
+
+## Cookie consent banner (24 Dec 2026, v1.1k)
+
+Found that the privacy page promised EU/UK/Swiss visitors a "certified consent message" that did not exist, and the
+code switched their Analytics cookies off with no way to turn them on. Fixed: a small banner (Accept / Decline) now
+shows to every visitor once, the choice is remembered in the browser, Google Consent Mode is updated to match, and a
+"Cookie settings" link in the footer reopens it. Privacy page rewritten to match. Test added in `tests/test_site.py`.
+**Still to do when AdSense is approved:** switch to Google's own certified consent message (AdSense, Privacy & messaging)
+because Google requires a certified tool before showing personalised ads in Europe. Tracker: `docs/AeroJobs-Action-Tracker.xlsx`.
 
 ## Not set up yet
 

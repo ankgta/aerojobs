@@ -134,6 +134,17 @@ h3 { font-size: 1.1rem; font-weight: 600; }
   86%  { opacity: 0; }   /* green flash 2 off — gap */
   100% { opacity: 0; }
 }
+/* Cookie choices banner (shown once; footer link reopens it) */
+.consent-bar { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; max-width: 760px; margin: 0 auto;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px;
+  box-shadow: 0 8px 28px rgba(11, 31, 58, .18); font-size: .92rem; }
+.consent-bar[hidden] { display: none; }
+.consent-bar p { margin: 0; flex: 1 1 320px; line-height: 1.45; }
+.consent-actions { display: flex; gap: 8px; flex: 0 0 auto; }
+.consent-actions .btn { min-height: 40px; padding: 0 18px; }
+.linklike { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+
 @media (prefers-reduced-motion: reduce) {
   .nav-light { animation: none; opacity: 1; }
 }

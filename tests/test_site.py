@@ -84,3 +84,19 @@ def test_security_headers_on_live_build(tmp_path):
     Builder(out, False, empty, CONFIG_DIR / "employers.yaml").build()
     headers = (out / "_headers").read_text()
     assert "frame-ancestors 'self'" in headers and "nosniff" in headers and "Strict-Transport-Security" in headers
+
+
+def test_cookie_banner_and_privacy_page_match(tmp_path):
+    """The privacy page promises a cookie choice, so the banner, its buttons and the footer link must exist."""
+    sample.main()
+    out = tmp_path / "site"
+    Builder(out, True, DATA_DIR / "sample" / "jobs.json", DATA_DIR / "sample" / "employers.yaml").build()
+    home = (out / "index.html").read_text()
+    assert 'id="consent-bar"' in home
+    assert 'data-consent="granted"' in home and 'data-consent="denied"' in home
+    assert "data-consent-open" in home
+    assert "aj_consent" in home
+    privacy = (out / "privacy" / "index.html").read_text()
+    assert "Cookie settings" in privacy
+    assert "certified consent tool" not in privacy
+    assert "consent.js" not in home and "site.js" in home
